@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Flag parts in .harness files that are out of date with the shared library.
 
-Parts are matched by partNumber; ids are ignored because each harness keeps its
-own copies. Nothing is modified. Exit code is 1 if any outdated part is found.
+Parts are matched by partNumber; ids (and partId references to other parts)
+are compared by part number because each file keeps its own copies. Nothing is modified. Exit code is 1 if any outdated part is found.
 
 Usage:  python check_parts.py [harness files...]   (default: all *.harness here)
 """
@@ -25,12 +25,28 @@ def part_arrays(doc):
     return {k: v for k, v in doc.items() if k.endswith("Parts") and isinstance(v, list)}
 
 
+def normalize(value, pn_by_id):
+    """Swap part-id references (partId) for the referenced part number, since
+    each file gives its copy of a part a different id."""
+    if isinstance(value, dict):
+        return {k: (pn_by_id.get(v, v) if k == "partId" else normalize(v, pn_by_id))
+                for k, v in value.items()}
+    if isinstance(value, list):
+        return [normalize(v, pn_by_id) for v in value]
+    return value
+
+
+def index_parts(arrays):
+    pn_by_id = {p["id"]: p.get("partNumber") for parts in arrays.values() for p in parts if "id" in p}
+    return {k: [normalize(p, pn_by_id) for p in parts] for k, parts in arrays.items()}
+
+
 def main(paths):
-    lib = part_arrays(load(LIBRARY))
+    lib = index_parts(part_arrays(load(LIBRARY)))
     outdated = 0
     for path in paths:
         print(f"== {os.path.basename(path)}")
-        for kind, parts in part_arrays(load(path)).items():
+        for kind, parts in index_parts(part_arrays(load(path))).items():
             lib_parts = {p.get("partNumber"): p for p in lib.get(kind, [])}
             for part in parts:
                 pn = part.get("partNumber", "<no partNumber>")

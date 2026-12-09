@@ -1107,6 +1107,7 @@
       "partNumber": "22-01-3047",
       "description": "KK 254 Crimp Housing, Friction Ramp with Polarizing Ribs. Molex 0022013047. Engineering number 2695-04RP.",
       "manufacturer": "Molex",
+      "numberOfCavities": 4,
       "configurations": [
         {
           "id": "stmOp0-tmR1uGdlFBI-uP",
@@ -1121,8 +1122,7 @@
             }
           ]
         }
-      ],
-      "numberOfCavities": 4
+      ]
     },
     {
       "id": "MYXM6wqIYxGwMDj6mtxYb",
