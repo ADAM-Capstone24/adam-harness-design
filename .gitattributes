@@ -1,0 +1,3 @@
+*.harness text eol=lf
+*.harnesslib text eol=lf
+*.md text eol=lf

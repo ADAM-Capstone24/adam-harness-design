@@ -1,0 +1,1947 @@
+{
+  "$schema": "https://docs.harness.design/files/harness/schema/v1.3.json",
+  "$docs": "https://docs.harness.design/files/harness/editing-guide.md",
+  "version": 1.3,
+  "lengthUnit": "mm",
+  "wires": [
+    {
+      "id": "UERJx9",
+      "color": "Red",
+      "source": {
+        "id": "VUkBvU",
+        "handle": "nkYAfW"
+      },
+      "target": {
+        "id": "4XL7Ga",
+        "handle": "1meWSO"
+      }
+    },
+    {
+      "id": "MXi9Ti",
+      "color": "Orange",
+      "source": {
+        "id": "VUkBvU",
+        "handle": "vYBub_"
+      },
+      "target": {
+        "id": "4XL7Ga",
+        "handle": "AH7sFx"
+      }
+    },
+    {
+      "id": "yb5dhZ",
+      "color": "Yellow",
+      "source": {
+        "id": "VUkBvU",
+        "handle": "JAz-Gq"
+      },
+      "target": {
+        "id": "4XL7Ga",
+        "handle": "A6Nvig"
+      }
+    },
+    {
+      "id": "S3oW2Y",
+      "color": "Green",
+      "source": {
+        "id": "WpF4fG",
+        "handle": "lfGlQ1"
+      },
+      "target": {
+        "id": "N_rYx_",
+        "handle": "2mAlJM"
+      }
+    },
+    {
+      "id": "6xLYx6",
+      "color": "Blue",
+      "source": {
+        "id": "WpF4fG",
+        "handle": "4838Ko"
+      },
+      "target": {
+        "id": "N_rYx_",
+        "handle": "gtq9zE"
+      }
+    },
+    {
+      "id": "hsO5tx",
+      "color": "Violet",
+      "source": {
+        "id": "WpF4fG",
+        "handle": "KeBje9"
+      },
+      "target": {
+        "id": "N_rYx_",
+        "handle": "Rnox8Y"
+      }
+    },
+    {
+      "id": "ghm6HF",
+      "color": "Red",
+      "source": {
+        "id": "3UC5Gn",
+        "handle": "0YMgMW"
+      },
+      "target": {
+        "id": "lcTi_e",
+        "handle": "GVz8O2"
+      }
+    },
+    {
+      "id": "DKCXiP",
+      "color": "Orange",
+      "source": {
+        "id": "3UC5Gn",
+        "handle": "mT6FtX"
+      },
+      "target": {
+        "id": "lcTi_e",
+        "handle": "nh_Zqo"
+      }
+    },
+    {
+      "id": "z1X4HR",
+      "color": "Yellow",
+      "source": {
+        "id": "3UC5Gn",
+        "handle": "tWwh5J"
+      },
+      "target": {
+        "id": "lcTi_e",
+        "handle": "nq7-UQ"
+      }
+    },
+    {
+      "id": "-iEKcL",
+      "color": "Green",
+      "source": {
+        "id": "3UC5Gn",
+        "handle": "rG6ofY"
+      },
+      "target": {
+        "id": "lcTi_e",
+        "handle": "CcJI0X"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "4XL7Ga",
+      "label": "Proximity Sensor X",
+      "partId": "Gar3Bl87NuKjaiMyHmHBj",
+      "cavities": [
+        {
+          "id": "1meWSO",
+          "signal": "V+"
+        },
+        {
+          "id": "vkMmgs",
+          "signal": "Iout"
+        },
+        {
+          "id": "A6Nvig",
+          "signal": "V-"
+        },
+        {
+          "id": "AH7sFx",
+          "signal": "Vout"
+        }
+      ],
+      "layoutPosition": {
+        "x": 960,
+        "y": 420
+      },
+      "schematicPosition": {
+        "x": 870,
+        "y": 210
+      }
+    },
+    {
+      "id": "N_rYx_",
+      "label": "Proximity Sensor Y",
+      "partId": "Gar3Bl87NuKjaiMyHmHBj",
+      "cavities": [
+        {
+          "id": "2mAlJM",
+          "signal": "V+"
+        },
+        {
+          "id": "ryTSq1",
+          "signal": "Iout"
+        },
+        {
+          "id": "Rnox8Y",
+          "signal": "V-"
+        },
+        {
+          "id": "gtq9zE",
+          "signal": "Vout"
+        }
+      ],
+      "layoutPosition": {
+        "x": 960,
+        "y": 330
+      },
+      "schematicPosition": {
+        "x": 870,
+        "y": 420
+      }
+    },
+    {
+      "id": "lcTi_e",
+      "label": "Load Cell",
+      "partId": "mZyisyjbkZjV6UZUowcbM",
+      "cavities": [
+        {
+          "id": "GVz8O2",
+          "signal": "Excitation+",
+          "contactPartId": "y9JdmILymHjlmV26ujzxH"
+        },
+        {
+          "id": "nq7-UQ",
+          "signal": "Signal+",
+          "contactPartId": "y9JdmILymHjlmV26ujzxH"
+        },
+        {
+          "id": "CcJI0X",
+          "signal": "Signal-",
+          "contactPartId": "y9JdmILymHjlmV26ujzxH"
+        },
+        {
+          "id": "nh_Zqo",
+          "signal": "Excitation-",
+          "contactPartId": "y9JdmILymHjlmV26ujzxH"
+        }
+      ],
+      "layoutPosition": {
+        "x": 930,
+        "y": 540
+      },
+      "schematicPosition": {
+        "x": 870,
+        "y": 630
+      }
+    },
+    {
+      "id": "3UC5Gn",
+      "label": "P2",
+      "partId": "uVmAutYcFx0KMz4JpaNOK",
+      "cavities": [
+        {
+          "id": "0YMgMW",
+          "signal": "+5V",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "tWwh5J",
+          "signal": "SIG+",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "rG6ofY",
+          "signal": "SIG-",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "mT6FtX",
+          "signal": "GND",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        }
+      ],
+      "layoutPosition": {
+        "x": 390,
+        "y": 510
+      },
+      "schematicPosition": {
+        "x": 510,
+        "y": 630
+      }
+    },
+    {
+      "id": "VUkBvU",
+      "label": "P3",
+      "partId": "uVmAutYcFx0KMz4JpaNOK",
+      "cavities": [
+        {
+          "id": "nkYAfW",
+          "signal": "+24V",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "vYBub_",
+          "signal": "Vin",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "uLu3Iz",
+          "signal": "NC"
+        },
+        {
+          "id": "JAz-Gq",
+          "signal": "GND",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        }
+      ],
+      "layoutPosition": {
+        "x": 390,
+        "y": 330
+      },
+      "schematicPosition": {
+        "x": 510,
+        "y": 210
+      }
+    },
+    {
+      "id": "WpF4fG",
+      "label": "P4",
+      "partId": "uVmAutYcFx0KMz4JpaNOK",
+      "cavities": [
+        {
+          "id": "lfGlQ1",
+          "signal": "+24V",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "4838Ko",
+          "signal": "Vin",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        },
+        {
+          "id": "9vR62g",
+          "signal": "NC"
+        },
+        {
+          "id": "KeBje9",
+          "signal": "GND",
+          "contactPartId": "J4V0J0KKtKy7b4eLTDh1R"
+        }
+      ],
+      "layoutPosition": {
+        "x": 390,
+        "y": 420
+      },
+      "schematicPosition": {
+        "x": 510,
+        "y": 420
+      }
+    },
+    {
+      "id": "Je4CtA",
+      "label": "FR4115_0",
+      "partId": "MYXM6wqIYxGwMDj6mtxYb",
+      "cavities": [
+        {
+          "id": "RYduQH"
+        },
+        {
+          "id": "imI2S_"
+        },
+        {
+          "id": "kR-J3s"
+        },
+        {
+          "id": "3vw8ag"
+        }
+      ],
+      "layoutPosition": {
+        "x": 1050,
+        "y": 540
+      },
+      "schematicPosition": {
+        "x": 1110,
+        "y": 630
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "id": "RnkKmK",
+      "length": {
+        "unit": "mm",
+        "value": 30
+      },
+      "sourceId": "WpF4fG",
+      "targetId": "V8NIg2"
+    },
+    {
+      "id": "-fMXIo",
+      "length": {
+        "unit": "mm",
+        "value": 30
+      },
+      "sourceId": "3UC5Gn",
+      "targetId": "V8NIg2"
+    },
+    {
+      "id": "m3FPaI",
+      "length": {
+        "unit": "mm",
+        "value": 30
+      },
+      "sourceId": "VUkBvU",
+      "targetId": "V8NIg2"
+    },
+    {
+      "id": "r2a0Mo",
+      "length": {
+        "unit": "mm",
+        "value": 20
+      },
+      "sourceId": "4XL7Ga",
+      "targetId": "hndOpw"
+    },
+    {
+      "id": "iFI1R4",
+      "length": {
+        "unit": "mm",
+        "value": 50
+      },
+      "sourceId": "V8NIg2",
+      "targetId": "hndOpw"
+    },
+    {
+      "id": "GW9Fs4",
+      "length": {
+        "unit": "mm",
+        "value": 20
+      },
+      "sourceId": "N_rYx_",
+      "targetId": "hndOpw"
+    },
+    {
+      "id": "iyW-zi",
+      "length": {
+        "unit": "mm",
+        "value": 20
+      },
+      "sourceId": "lcTi_e",
+      "targetId": "hndOpw"
+    }
+  ],
+  "mates": [
+    {
+      "id": "UwVtGG",
+      "sourceId": "lcTi_e",
+      "targetId": "Je4CtA"
+    }
+  ],
+  "branchPoints": [
+    {
+      "id": "V8NIg2",
+      "layoutPosition": {
+        "x": 510,
+        "y": 420
+      }
+    },
+    {
+      "id": "hndOpw",
+      "layoutPosition": {
+        "x": 780,
+        "y": 420
+      }
+    }
+  ],
+  "contactParts": [
+    {
+      "id": "J4V0J0KKtKy7b4eLTDh1R",
+      "url": "https://www.molex.com/en-us/products/part-detail/08500031",
+      "type": "Crimp",
+      "image": {
+        "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/manual/en-us/images/480/4809/0008500031_hires.JPG",
+        "source": "url"
+      },
+      "gender": "Socket",
+      "maxGauge": {
+        "unit": "AWG",
+        "value": 22
+      },
+      "minGauge": {
+        "unit": "AWG",
+        "value": 30
+      },
+      "partNumber": "08-50-0031",
+      "description": "KK 254 Cat Ear Crimp Terminal 4809, Hot Tin Dip. Molex 0008500031. Engineering number 4809C-(P918).",
+      "contactColor": "Silver",
+      "manufacturer": "Molex"
+    },
+    {
+      "id": "y9JdmILymHjlmV26ujzxH",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eZH.pdf",
+      "type": "Crimp",
+      "image": {
+        "url": "https://assets.lcsc.com/images/lcsc/900x900/20230111_JST-SZH-003T-P0-5_C263766_front.jpg",
+        "source": "url"
+      },
+      "gender": "Socket",
+      "maxGauge": {
+        "unit": "AWG",
+        "value": 28
+      },
+      "minGauge": {
+        "unit": "AWG",
+        "value": 32
+      },
+      "partNumber": "SZH-003T-P0.5",
+      "description": "ZH series crimp receptacle contact, phosphor bronze, tin plated; insulation O.D. 0.5 to 0.9 mm.",
+      "contactColor": "Silver",
+      "manufacturer": "JST"
+    }
+  ],
+  "connectorParts": [
+    {
+      "id": "Gar3Bl87NuKjaiMyHmHBj",
+      "url": "https://www.binder-connector.com/en/products/automation-technology/m12-a/99-0429-162-04-m12-a-male-angled-connector-contacts-4-2-x-2-10-30-mm-oe-40-50-mm-unshielded-screw-clamp-ip67-ul",
+      "image": {
+        "url": "https://www.binder-connector.com/prod_media/produktfoto_seo/713_1_WS_Duo_Ku_PG11_4p_5p.jpg",
+        "source": "url"
+      },
+      "views": {
+        "id": "binder-99-0429-162-04",
+        "top": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              -0.02,
+              20.18
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                1.98,
+                18.18
+              ]
+            ]
+          },
+          "width": 39.96,
+          "height": 20.16,
+          "outline": [
+            [
+              [
+                1.25,
+                0
+              ],
+              [
+                38.71,
+                0
+              ],
+              [
+                38.75,
+                0.05
+              ],
+              [
+                38.9,
+                0.05
+              ],
+              [
+                38.96,
+                0.11
+              ],
+              [
+                39.06,
+                0.11
+              ],
+              [
+                39.25,
+                0.21
+              ],
+              [
+                39.65,
+                0.56
+              ],
+              [
+                39.86,
+                0.9
+              ],
+              [
+                39.9,
+                1.21
+              ],
+              [
+                39.96,
+                1.25
+              ],
+              [
+                39.96,
+                18.91
+              ],
+              [
+                39.9,
+                18.96
+              ],
+              [
+                39.86,
+                19.25
+              ],
+              [
+                39.65,
+                19.61
+              ],
+              [
+                39.25,
+                19.96
+              ],
+              [
+                39.06,
+                20.05
+              ],
+              [
+                38.96,
+                20.05
+              ],
+              [
+                38.9,
+                20.11
+              ],
+              [
+                38.75,
+                20.11
+              ],
+              [
+                38.71,
+                20.16
+              ],
+              [
+                1.25,
+                20.16
+              ],
+              [
+                1.21,
+                20.11
+              ],
+              [
+                1.06,
+                20.11
+              ],
+              [
+                1,
+                20.05
+              ],
+              [
+                0.9,
+                20.05
+              ],
+              [
+                0.71,
+                19.96
+              ],
+              [
+                0.3,
+                19.61
+              ],
+              [
+                0.11,
+                19.25
+              ],
+              [
+                0.05,
+                18.96
+              ],
+              [
+                0,
+                18.91
+              ],
+              [
+                0,
+                1.25
+              ],
+              [
+                0.05,
+                1.21
+              ],
+              [
+                0.11,
+                0.9
+              ],
+              [
+                0.3,
+                0.56
+              ],
+              [
+                0.71,
+                0.21
+              ],
+              [
+                0.9,
+                0.11
+              ],
+              [
+                1,
+                0.11
+              ],
+              [
+                1.06,
+                0.05
+              ],
+              [
+                1.21,
+                0.05
+              ]
+            ]
+          ]
+        },
+        "side": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              -0.02,
+              17.98
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                1.98,
+                15.98
+              ]
+            ]
+          },
+          "width": 39.96,
+          "height": 17.96,
+          "outline": [
+            [
+              [
+                1.25,
+                0
+              ],
+              [
+                38.71,
+                0
+              ],
+              [
+                38.75,
+                0.05
+              ],
+              [
+                39.06,
+                0.11
+              ],
+              [
+                39.4,
+                0.3
+              ],
+              [
+                39.65,
+                0.56
+              ],
+              [
+                39.86,
+                0.9
+              ],
+              [
+                39.9,
+                1.21
+              ],
+              [
+                39.96,
+                1.25
+              ],
+              [
+                39.96,
+                16.71
+              ],
+              [
+                39.9,
+                16.75
+              ],
+              [
+                39.86,
+                17.05
+              ],
+              [
+                39.65,
+                17.41
+              ],
+              [
+                39.25,
+                17.75
+              ],
+              [
+                39.06,
+                17.86
+              ],
+              [
+                38.96,
+                17.86
+              ],
+              [
+                38.9,
+                17.91
+              ],
+              [
+                38.75,
+                17.91
+              ],
+              [
+                38.71,
+                17.96
+              ],
+              [
+                1.25,
+                17.96
+              ],
+              [
+                1.21,
+                17.91
+              ],
+              [
+                0.9,
+                17.86
+              ],
+              [
+                0.56,
+                17.66
+              ],
+              [
+                0.3,
+                17.41
+              ],
+              [
+                0.11,
+                17.05
+              ],
+              [
+                0.05,
+                16.75
+              ],
+              [
+                0,
+                16.71
+              ],
+              [
+                0,
+                1.25
+              ],
+              [
+                0.05,
+                1.21
+              ],
+              [
+                0.11,
+                0.9
+              ],
+              [
+                0.3,
+                0.56
+              ],
+              [
+                0.71,
+                0.21
+              ],
+              [
+                0.9,
+                0.11
+              ],
+              [
+                1,
+                0.11
+              ],
+              [
+                1.06,
+                0.05
+              ],
+              [
+                1.21,
+                0.05
+              ]
+            ]
+          ]
+        }
+      },
+      "gender": "Male",
+      "pinout": {
+        "id": "binder-m12-a-4",
+        "name": "M12-A 4-way",
+        "pins": [
+          {
+            "x": 2.59,
+            "y": -0.01,
+            "size": 2.14
+          },
+          {
+            "x": 0.01,
+            "y": -2.59,
+            "size": 2.14
+          },
+          {
+            "x": -2.59,
+            "y": -0.01,
+            "size": 2.14
+          },
+          {
+            "x": 0.01,
+            "y": 2.6,
+            "size": 2.14
+          }
+        ],
+        "outline": {
+          "type": "circle",
+          "diameter": 8.5
+        },
+        "features": [
+          {
+            "x": 3.01,
+            "y": -3.01,
+            "layer": "front",
+            "shape": {
+              "type": "rect",
+              "width": 1.11,
+              "height": 2.35
+            },
+            "rotation": 45
+          }
+        ]
+      },
+      "partNumber": "99 0429 162 04",
+      "description": "binder M12-A series 713 angled connector; screw locking, screw clamp termination, cable Ø 2.1-3.0 mm (2 cable) or 4-5 mm (2 cable), IP67, unshielded.",
+      "manufacturer": "Binder",
+      "numberOfCavities": 4
+    },
+    {
+      "id": "uVmAutYcFx0KMz4JpaNOK",
+      "url": "https://www.molex.com/en-us/products/part-detail/22013047",
+      "color": "White",
+      "image": {
+        "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/manual/en-us/images/269/2695/0022013047_hires.JPG",
+        "source": "url"
+      },
+      "views": {
+        "id": "molex-50-29-1559",
+        "top": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              -0.02,
+              10.68
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                -0.02,
+                10.68
+              ]
+            ]
+          },
+          "lines": [
+            [
+              [
+                10.52,
+                1.27
+              ],
+              [
+                10.52,
+                0.26
+              ]
+            ],
+            [
+              [
+                10.52,
+                10.42
+              ],
+              [
+                10.52,
+                9.4
+              ]
+            ],
+            [
+              [
+                10.52,
+                9.4
+              ],
+              [
+                10.52,
+                1.27
+              ]
+            ],
+            [
+              [
+                12.53,
+                9.4
+              ],
+              [
+                10.52,
+                9.4
+              ]
+            ],
+            [
+              [
+                12.53,
+                1.27
+              ],
+              [
+                10.52,
+                1.27
+              ]
+            ]
+          ],
+          "width": 12.66,
+          "height": 10.66,
+          "outline": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                12.66,
+                0
+              ],
+              [
+                12.66,
+                10.66
+              ],
+              [
+                0,
+                10.66
+              ]
+            ]
+          ]
+        },
+        "side": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              1.78,
+              6.58
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                1.78,
+                6.58
+              ]
+            ]
+          },
+          "width": 12.66,
+          "height": 6.55,
+          "outline": [
+            [
+              [
+                10.51,
+                0
+              ],
+              [
+                12.66,
+                0
+              ],
+              [
+                12.66,
+                6.55
+              ],
+              [
+                2.21,
+                6.55
+              ],
+              [
+                0,
+                6.55
+              ],
+              [
+                0,
+                1.81
+              ],
+              [
+                10.41,
+                1.81
+              ],
+              [
+                10.51,
+                1.71
+              ]
+            ]
+          ]
+        }
+      },
+      "gender": "Female",
+      "pinout": {
+        "id": "molex-kk-254-4",
+        "name": "KK 254 4-way",
+        "pins": [
+          {
+            "x": -3.81,
+            "y": -0.9,
+            "size": 2,
+            "shape": "rect",
+            "height": 2
+          },
+          {
+            "x": -1.27,
+            "y": -0.9,
+            "size": 2,
+            "shape": "rect",
+            "height": 2
+          },
+          {
+            "x": 1.27,
+            "y": -0.9,
+            "size": 2,
+            "shape": "rect",
+            "height": 2
+          },
+          {
+            "x": 3.81,
+            "y": -0.9,
+            "size": 2,
+            "shape": "rect",
+            "height": 2
+          }
+        ],
+        "outline": {
+          "type": "rect",
+          "width": 10.72,
+          "height": 4.82,
+          "cornerRadius": 0.6
+        },
+        "features": [
+          {
+            "y": -2.41,
+            "layer": "behind",
+            "shape": {
+              "type": "rect",
+              "width": 3,
+              "height": 1.6
+            }
+          }
+        ],
+        "mirrored": true
+      },
+      "partNumber": "22-01-3047",
+      "description": "KK 254 Crimp Housing, Friction Ramp with Polarizing Ribs. Molex 0022013047. Engineering number 2695-04RP.",
+      "manufacturer": "Molex",
+      "configurations": [
+        {
+          "id": "stmOp0-tmR1uGdlFBI-uP",
+          "accessories": [
+            {
+              "id": "eGfBvLPF439wbj0LcBdjc",
+              "rule": {
+                "gaugeFromPart": true
+              },
+              "type": "ContactPart",
+              "partId": "J4V0J0KKtKy7b4eLTDh1R"
+            }
+          ]
+        }
+      ],
+      "numberOfCavities": 4
+    },
+    {
+      "id": "MYXM6wqIYxGwMDj6mtxYb",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eSM.pdf",
+      "color": "White",
+      "image": {
+        "url": "https://assets.lcsc.com/images/lcsc/900x900/20230120_JST-SMR-04V-N_C566661_front.jpg",
+        "source": "url"
+      },
+      "views": {
+        "id": "jst-smr-04v-n",
+        "top": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              1.23,
+              11.73
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                1.53,
+                11.43
+              ]
+            ]
+          },
+          "lines": [
+            [
+              [
+                3.58,
+                4.58
+              ],
+              [
+                18.03,
+                4.58
+              ]
+            ],
+            [
+              [
+                3.58,
+                8.38
+              ],
+              [
+                18.03,
+                8.38
+              ]
+            ],
+            [
+              [
+                3.58,
+                4.58
+              ],
+              [
+                3.58,
+                8.38
+              ]
+            ],
+            [
+              [
+                14.88,
+                4.58
+              ],
+              [
+                14.88,
+                8.38
+              ]
+            ]
+          ],
+          "width": 18.16,
+          "height": 12.95,
+          "outline": [
+            [
+              [
+                11.01,
+                0
+              ],
+              [
+                17.96,
+                0
+              ],
+              [
+                18.11,
+                0.11
+              ],
+              [
+                18.16,
+                0.21
+              ],
+              [
+                18.16,
+                12.76
+              ],
+              [
+                18.11,
+                12.86
+              ],
+              [
+                17.96,
+                12.95
+              ],
+              [
+                11.01,
+                12.95
+              ],
+              [
+                10.95,
+                12.91
+              ],
+              [
+                10.8,
+                12.91
+              ],
+              [
+                10.7,
+                12.86
+              ],
+              [
+                10.41,
+                12.61
+              ],
+              [
+                10.41,
+                12.55
+              ],
+              [
+                10.26,
+                12.36
+              ],
+              [
+                10.2,
+                11.95
+              ],
+              [
+                10.16,
+                11.86
+              ],
+              [
+                9.95,
+                11.7
+              ],
+              [
+                8.36,
+                11.7
+              ],
+              [
+                0.11,
+                11.7
+              ],
+              [
+                0,
+                11.61
+              ],
+              [
+                0,
+                1.36
+              ],
+              [
+                0.11,
+                1.25
+              ],
+              [
+                9.95,
+                1.25
+              ],
+              [
+                10.16,
+                1.11
+              ],
+              [
+                10.2,
+                1
+              ],
+              [
+                10.26,
+                0.61
+              ],
+              [
+                10.41,
+                0.41
+              ],
+              [
+                10.41,
+                0.36
+              ],
+              [
+                10.7,
+                0.11
+              ],
+              [
+                10.8,
+                0.05
+              ],
+              [
+                10.95,
+                0.05
+              ]
+            ]
+          ]
+        },
+        "side": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              2.93,
+              7.93
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                3.23,
+                7.63
+              ]
+            ]
+          },
+          "width": 18.16,
+          "height": 9.16,
+          "outline": [
+            [
+              [
+                3.81,
+                0
+              ],
+              [
+                18.05,
+                0
+              ],
+              [
+                18.16,
+                0.11
+              ],
+              [
+                18.16,
+                1.65
+              ],
+              [
+                18.11,
+                1.71
+              ],
+              [
+                18.11,
+                1.86
+              ],
+              [
+                18.16,
+                1.9
+              ],
+              [
+                18.16,
+                8.95
+              ],
+              [
+                18.11,
+                9.05
+              ],
+              [
+                17.96,
+                9.16
+              ],
+              [
+                14.86,
+                9.16
+              ],
+              [
+                11.01,
+                9.16
+              ],
+              [
+                10.95,
+                9.11
+              ],
+              [
+                10.8,
+                9.11
+              ],
+              [
+                10.61,
+                8.95
+              ],
+              [
+                10.55,
+                8.95
+              ],
+              [
+                10.41,
+                8.8
+              ],
+              [
+                10.41,
+                8.76
+              ],
+              [
+                10.26,
+                8.55
+              ],
+              [
+                10.2,
+                8.16
+              ],
+              [
+                10.16,
+                8.05
+              ],
+              [
+                9.95,
+                7.91
+              ],
+              [
+                0.11,
+                7.91
+              ],
+              [
+                0,
+                7.8
+              ],
+              [
+                0,
+                3.06
+              ],
+              [
+                0.11,
+                2.95
+              ],
+              [
+                3.36,
+                2.95
+              ],
+              [
+                3.45,
+                2.9
+              ],
+              [
+                3.61,
+                2.7
+              ],
+              [
+                3.61,
+                1.61
+              ],
+              [
+                3.65,
+                1.56
+              ],
+              [
+                3.61,
+                1.46
+              ],
+              [
+                3.61,
+                0.21
+              ],
+              [
+                3.65,
+                0.11
+              ]
+            ]
+          ]
+        }
+      },
+      "gender": "Male",
+      "pinout": {
+        "id": "jst-sm-4",
+        "name": "SM 4-way (approx.)",
+        "pins": [
+          {
+            "x": 3.75,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": -3.75,
+            "y": 0,
+            "size": 2
+          }
+        ],
+        "outline": {
+          "type": "rect",
+          "width": 13,
+          "height": 7.5,
+          "cornerRadius": 0.9
+        },
+        "features": [
+          {
+            "y": -3.75,
+            "layer": "behind",
+            "shape": {
+              "type": "rect",
+              "width": 3.8,
+              "height": 3.4
+            }
+          }
+        ]
+      },
+      "partNumber": "SMR-04V-N",
+      "description": "SM series 2.5 mm pitch wire-to-wire receptacle housing for pin contacts, single row, PA 6; panel mount or free hanging.",
+      "manufacturer": "JST",
+      "numberOfCavities": 4
+    },
+    {
+      "id": "mZyisyjbkZjV6UZUowcbM",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eSM.pdf",
+      "color": "White",
+      "image": {
+        "url": "https://assets.lcsc.com/images/lcsc/900x900/20230120_JST-SMP-04V-NC_C566659_front.jpg",
+        "source": "url"
+      },
+      "views": {
+        "id": "jst-smp-04v-nc",
+        "top": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              2.98,
+              13.48
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                3.28,
+                13.18
+              ]
+            ]
+          },
+          "lines": [
+            [
+              [
+                1.48,
+                3.08
+              ],
+              [
+                1.48,
+                6.33
+              ]
+            ],
+            [
+              [
+                1.48,
+                10.13
+              ],
+              [
+                1.48,
+                13.33
+              ]
+            ],
+            [
+              [
+                0.08,
+                6.33
+              ],
+              [
+                1.48,
+                6.33
+              ]
+            ],
+            [
+              [
+                0.08,
+                10.13
+              ],
+              [
+                1.48,
+                10.13
+              ]
+            ],
+            [
+              [
+                10.18,
+                6.68
+              ],
+              [
+                10.18,
+                9.78
+              ]
+            ],
+            [
+              [
+                10.18,
+                6.68
+              ],
+              [
+                11.53,
+                6.68
+              ]
+            ],
+            [
+              [
+                10.18,
+                9.78
+              ],
+              [
+                11.53,
+                9.78
+              ]
+            ]
+          ],
+          "width": 11.66,
+          "height": 16.46,
+          "outline": [
+            [
+              [
+                1.4,
+                0
+              ],
+              [
+                4.4,
+                0
+              ],
+              [
+                5.9,
+                1.5
+              ],
+              [
+                5.95,
+                1.5
+              ],
+              [
+                7.41,
+                2.95
+              ],
+              [
+                7.51,
+                3.01
+              ],
+              [
+                11.45,
+                3.01
+              ],
+              [
+                11.55,
+                3.06
+              ],
+              [
+                11.66,
+                3.2
+              ],
+              [
+                11.66,
+                13.26
+              ],
+              [
+                11.61,
+                13.36
+              ],
+              [
+                11.45,
+                13.45
+              ],
+              [
+                7.51,
+                13.45
+              ],
+              [
+                7.41,
+                13.51
+              ],
+              [
+                5.95,
+                14.96
+              ],
+              [
+                5.9,
+                14.96
+              ],
+              [
+                4.4,
+                16.46
+              ],
+              [
+                1.4,
+                16.46
+              ],
+              [
+                1.4,
+                15.21
+              ],
+              [
+                1.4,
+                15.11
+              ],
+              [
+                4.31,
+                15.11
+              ],
+              [
+                4.4,
+                15.05
+              ],
+              [
+                4.61,
+                14.86
+              ],
+              [
+                4.65,
+                14.86
+              ],
+              [
+                4.76,
+                14.75
+              ],
+              [
+                4.76,
+                14.71
+              ],
+              [
+                4.86,
+                14.61
+              ],
+              [
+                4.9,
+                14.61
+              ],
+              [
+                5.01,
+                14.5
+              ],
+              [
+                5.01,
+                14.45
+              ],
+              [
+                5.65,
+                13.8
+              ],
+              [
+                5.7,
+                13.7
+              ],
+              [
+                5.65,
+                13.61
+              ],
+              [
+                5.45,
+                13.45
+              ],
+              [
+                0.21,
+                13.45
+              ],
+              [
+                0.11,
+                13.41
+              ],
+              [
+                0,
+                13.26
+              ],
+              [
+                0,
+                3.2
+              ],
+              [
+                0.05,
+                3.11
+              ],
+              [
+                0.21,
+                3.01
+              ],
+              [
+                5.45,
+                3.01
+              ],
+              [
+                5.56,
+                2.95
+              ],
+              [
+                5.7,
+                2.76
+              ],
+              [
+                5.65,
+                2.65
+              ],
+              [
+                4.4,
+                1.4
+              ],
+              [
+                4.31,
+                1.35
+              ],
+              [
+                1.4,
+                1.35
+              ]
+            ]
+          ]
+        },
+        "side": {
+          "rear": {
+            "at": -0.02,
+            "boot": [
+              -0.02,
+              7.38
+            ],
+            "exit": "back",
+            "exits": [
+              [
+                0.58,
+                6.78
+              ]
+            ]
+          },
+          "width": 11.66,
+          "height": 7.36,
+          "outline": [
+            [
+              [
+                0.21,
+                0
+              ],
+              [
+                11.45,
+                0
+              ],
+              [
+                11.55,
+                0.05
+              ],
+              [
+                11.66,
+                0.21
+              ],
+              [
+                11.66,
+                7.16
+              ],
+              [
+                11.61,
+                7.26
+              ],
+              [
+                11.45,
+                7.36
+              ],
+              [
+                0.21,
+                7.36
+              ],
+              [
+                0.11,
+                7.3
+              ],
+              [
+                0,
+                7.16
+              ],
+              [
+                0,
+                0.21
+              ],
+              [
+                0.05,
+                0.11
+              ]
+            ]
+          ]
+        }
+      },
+      "gender": "Female",
+      "pinout": {
+        "id": "jst-sm-4",
+        "name": "SM 4-way (approx.)",
+        "pins": [
+          {
+            "x": -3.75,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "size": 2
+          },
+          {
+            "x": 3.75,
+            "y": 0,
+            "size": 2
+          }
+        ],
+        "outline": {
+          "type": "rect",
+          "width": 13,
+          "height": 7.5,
+          "cornerRadius": 0.9
+        },
+        "features": [
+          {
+            "y": -3.75,
+            "layer": "behind",
+            "shape": {
+              "type": "rect",
+              "width": 3.8,
+              "height": 3.4
+            }
+          }
+        ],
+        "mirrored": true
+      },
+      "partNumber": "SMP-04V-NC",
+      "description": "SM series 2.5 mm pitch wire-to-wire plug housing for socket contacts, single row, PA 6; panel mount or free hanging.",
+      "manufacturer": "JST",
+      "numberOfCavities": 4
+    }
+  ]
+}
