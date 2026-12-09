@@ -1,0 +1,20 @@
+name: Check parts against library
+
+on:
+  pull_request:
+    paths:
+      - "**.harness"
+      - "**.harnesslib"
+      - "check_parts.py"
+  push:
+    branches: [main]
+
+jobs:
+  check-parts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python check_parts.py
